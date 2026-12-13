@@ -1,0 +1,89 @@
+{
+ "box": [
+  51.99,
+  53.35,
+  -53.14,
+  -52.02
+ ],
+ "simbad": {
+  "source": "https://simbad.cfa.harvard.edu/simbad/sim-tap/sync",
+  "query": "SELECT main_id, ra, dec, otype FROM basic WHERE otype IN ('gLe','gLS','LeI','LeG','LeQ') AND ra BETWEEN 51.990000 AND 53.350000 AND dec BETWEEN -53.140000 AND -52.020000",
+  "sha256": "6b08460390f0366b7aaf3e01607ef2b268eccea2dc57908d93c91aa61117c912",
+  "rows": [
+   {
+    "id": "[DBL2017] DES J0330-5228",
+    "ra": 52.737216,
+    "dec": -52.470283,
+    "type": "gLS"
+   },
+   {
+    "id": "[NBL2016] DES J0330-5228 A",
+    "ra": 52.735917,
+    "dec": -52.471431,
+    "type": "LeG"
+   }
+  ]
+ },
+ "vizier": {
+  "error": "<HTTPError 404: 'Not Found'>"
+ },
+ "eclipse": {
+  "source": "ECLIPSE_object_catalogue.csv, Zenodo 19654904 (sha256 of zip 5486e828...)",
+  "rows": [
+   {
+    "id": "EUCL-DR1-L013749",
+    "ra": 52.6912474855,
+    "dec": -52.3940849984,
+    "type": "ECLIPSE grade A"
+   },
+   {
+    "id": "EUCL-DR1-L011570",
+    "ra": 52.2167131841,
+    "dec": -52.5209283521,
+    "type": "ECLIPSE grade B"
+   },
+   {
+    "id": "EUCL-DR1-L012487",
+    "ra": 52.48663028757196,
+    "dec": -52.36410253684444,
+    "type": "ECLIPSE grade C"
+   },
+   {
+    "id": "EUCL-DR1-L009995",
+    "ra": 52.5967586221,
+    "dec": -53.0497466487,
+    "type": "ECLIPSE grade B"
+   },
+   {
+    "id": "EUCL-DR1-L003345",
+    "ra": 52.3968393617,
+    "dec": -52.333296296,
+    "type": "ECLIPSE grade A"
+   },
+   {
+    "id": "EUCL-DR1-L016185",
+    "ra": 52.9713571623,
+    "dec": -52.1796537179,
+    "type": "ECLIPSE grade B"
+   },
+   {
+    "id": "EUCL-DR1-L007887",
+    "ra": 52.479800202,
+    "dec": -52.3049622961,
+    "type": "ECLIPSE grade C"
+   },
+   {
+    "id": "EUCL-DR1-L004229",
+    "ra": 52.3364988836,
+    "dec": -53.0227684986,
+    "type": "ECLIPSE grade B"
+   },
+   {
+    "id": "EUCL-DR1-L011565",
+    "ra": 52.9080098852,
+    "dec": -52.513359065,
+    "type": "ECLIPSE grade B"
+   }
+  ]
+ }
+}

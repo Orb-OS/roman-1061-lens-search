@@ -1,0 +1,27 @@
+{
+ "records": 651,
+ "records_with_numerical_score": 641,
+ "unique_objects": 634,
+ "objects_with_numerical_score": 632,
+ "rows": {
+  "empirical": 112,
+  "fallback": 525,
+  "not_scored": 4
+ },
+ "recovered": 2,
+ "empirical_rows_with_v2_score": 107,
+ "cross_class_objects": 7,
+ "same_object_pairs": 17,
+ "threshold_5000": {
+  "empirical": {
+   "exceed": 4,
+   "gated": 4,
+   "detection_geometry": 3
+  },
+  "fallback": {
+   "exceed": 24,
+   "gated": 22,
+   "detection_geometry": 22
+  }
+ }
+}

@@ -1,0 +1,31 @@
+<figure id="f1"><svg viewBox="0 0 700 560" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif" font-size="12">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#355"/></marker></defs>
+<g fill="#eef4f6" stroke="#355" stroke-width="1.2">
+<rect x="20" y="10" width="420" height="52" rx="5"/>
+<rect x="20" y="88" width="420" height="52" rx="5"/>
+<rect x="20" y="166" width="420" height="66" rx="5"/>
+<rect x="20" y="258" width="420" height="80" rx="5"/>
+<rect x="20" y="364" width="420" height="66" rx="5"/>
+<rect x="20" y="456" width="420" height="80" rx="5" fill="#e4efe4"/>
+</g>
+<g fill="#fbf6ea" stroke="#975" stroke-width="1.2" stroke-dasharray="5 3">
+<rect x="470" y="258" width="210" height="172" rx="5"/>
+</g>
+<g stroke="#355" stroke-width="1.4" marker-end="url(#ar)">
+<line x1="230" y1="62" x2="230" y2="86"/><line x1="230" y1="140" x2="230" y2="164"/>
+<line x1="230" y1="232" x2="230" y2="256"/><line x1="230" y1="338" x2="230" y2="362"/>
+<line x1="230" y1="430" x2="230" y2="454"/>
+<line x1="440" y1="344" x2="468" y2="344"/>
+</g>
+<g fill="#111">
+<text x="34" y="32" font-weight="600">1. Data</text><text x="34" y="50">Public MAST L3 coadds: 118 skycells × 5 filters (590 files, 229.9 GB)</text>
+<text x="34" y="110" font-weight="600">2. Hosts</text><text x="34" y="128">Extended F146 sources, Kron AB 15 to 22: 33,887 searchable</text>
+<text x="34" y="188" font-weight="600">3. v1 residual search (flagging)</text><text x="34" y="206">Subtract a smooth model of each host; flag arc-like leftovers</text><text x="34" y="222">with predeclared cuts: 651 flags in 106 skycells</text>
+<text x="34" y="280" font-weight="600">4. v2.2 lens-model scoring (ranking)</text><text x="34" y="298">Lens model against a two-blob blend: modified ΔBIC statistic</text><text x="34" y="314">Gate, then five jittered fits (median); recorded tests:</text><text x="34" y="330">counter-image, colour, tangential alignment, curvature</text>
+<text x="34" y="386" font-weight="600">5. Two ranked lists, never merged</text><text x="34" y="404">Empirical PSF: 112 objects. Fallback (Gaussian) PSF: 525 objects</text><text x="34" y="420">634 unique objects in all</text>
+<text x="34" y="478" font-weight="600">6. Output for expert inspection</text><text x="34" y="496">Top 20 of the empirical list: the 20 flagged targets</text><text x="34" y="512">Top 20 of the fallback list: indicative only</text><text x="34" y="528">No discovery claim</text>
+<text x="484" y="280" font-weight="600">Cross-checks</text><text x="484" y="296" font-weight="600">(never re-rank the lists)</text>
+<text x="484" y="318">v3 calibrated ensemble</text><text x="484" y="334">CNN A (pretrained) and B</text><text x="484" y="350">(fine-tuned)</text><text x="484" y="366">Catalogue cross-match</text>
+<text x="484" y="390" font-weight="600">Measured negatives</text><text x="484" y="406">v3, physics bar,</text><text x="484" y="422">B1 residual mining, B2</text>
+</g></svg>
+<figcaption>Figure 1. The search pipeline. Solid boxes are the stages that produce the ranked lists. The dashed box holds cross-checks and approaches that were tested and did not work; none of them changes the ranking.</figcaption></figure>

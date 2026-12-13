@@ -1,0 +1,876 @@
+[
+ {
+  "cls": "empirical",
+  "rank": 1,
+  "cand_id": "054m53x63y58_66",
+  "stem": "emp_01_054m53x63y58_66",
+  "caption": "v1 residual arc S/N 663 at r = 0.57″, spanning 158°, centred at 4 o'clock; v2.2 θE 0.28″",
+  "v1_segment": {
+   "sn_int": 662.8681650891449,
+   "radius": 0.5711199857712217,
+   "az_extent_deg": 157.76281338496702,
+   "theta0": -0.4081870555239498,
+   "rad_width": 0.4079883528056418
+  },
+  "theta_e": 0.2801116628415789,
+  "lens_centre_as": [
+   -0.05498349999981388,
+   0.04573321972789944
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x63y58.json",
+  "search_sha256": "eadcaa15858a6713f5a283ab5cb932ce7acddd5363a9e9832fda1f0051c2ecb4"
+ },
+ {
+  "cls": "empirical",
+  "rank": 2,
+  "cand_id": "054m53x61y55_83",
+  "stem": "emp_02_054m53x61y55_83",
+  "caption": "v1 residual arc S/N 657 at r = 0.81″, spanning 106°, centred at 6 o'clock; v2.2 θE 0.47″",
+  "v1_segment": {
+   "sn_int": 656.769614194311,
+   "radius": 0.8136000731518358,
+   "az_extent_deg": 106.42446069366612,
+   "theta0": -1.744658479417431,
+   "rad_width": 0.33125086756782607
+  },
+  "theta_e": 0.4715003042784522,
+  "lens_centre_as": [
+   -0.0270267763329172,
+   -0.036071959391742965
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 3,
+  "cand_id": "054m53x61y61_237",
+  "stem": "emp_03_054m53x61y61_237",
+  "caption": "v1 residual arc S/N 234 at r = 0.44″, spanning 166°, centred at 3 o'clock; v2.2 θE 0.47″",
+  "v1_segment": {
+   "sn_int": 234.1731882270558,
+   "radius": 0.4389874141572205,
+   "az_extent_deg": 166.14328905323737,
+   "theta0": 0.007073966057689508,
+   "rad_width": 0.3801746614267054
+  },
+  "theta_e": 0.4747599126560911,
+  "lens_centre_as": [
+   0.04805184001002677,
+   0.05498349999999999
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x61y61.json",
+  "search_sha256": "5eba605ced97260389b9adce3c7704e0cb30819a164a3364b47f0c96d68d02fc"
+ },
+ {
+  "cls": "empirical",
+  "rank": 4,
+  "cand_id": "054m53x61y55_53",
+  "stem": "emp_04_054m53x61y55_53",
+  "caption": "v1 residual arc S/N 342 at r = 1.15″, spanning 84°, centred at 10 o'clock; v2.2 θE 0.57″",
+  "v1_segment": {
+   "sn_int": 341.51292057656326,
+   "radius": 1.1526918433025921,
+   "az_extent_deg": 83.84593897500216,
+   "theta0": 2.4879522184339997,
+   "rad_width": 0.4494947572124124
+  },
+  "theta_e": 0.5717256785335618,
+  "lens_centre_as": [
+   -0.05498349999999999,
+   -0.05498349999999999
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 5,
+  "cand_id": "054m53x61y55_214",
+  "stem": "emp_05_054m53x61y55_214",
+  "caption": "v1 residual arc S/N 435 at r = 0.50″, spanning 195°, centred at 10 o'clock; v2.2 θE 0.43″",
+  "v1_segment": {
+   "sn_int": 435.06344502053986,
+   "radius": 0.5032458936120274,
+   "az_extent_deg": 195.33838810108372,
+   "theta0": 2.640621765296551,
+   "rad_width": 0.5656801045157713
+  },
+  "theta_e": 0.4334874274833213,
+  "lens_centre_as": [
+   0.03451473955615189,
+   0.05498349999999997
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 6,
+  "cand_id": "054m53x61y59_277",
+  "stem": "emp_06_054m53x61y59_277",
+  "caption": "v1 residual arc S/N 335 at r = 1.74″, spanning 78°, centred at 12 o'clock; v2.2 θE 0.97″",
+  "v1_segment": {
+   "sn_int": 335.3127144945911,
+   "radius": 1.7405320044828427,
+   "az_extent_deg": 77.73544400310777,
+   "theta0": 1.460084312454471,
+   "rad_width": 0.5970443293981169
+  },
+  "theta_e": 0.966735413826909,
+  "lens_centre_as": [
+   0.05498349963246286,
+   -0.05498349966624867
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x61y59.json",
+  "search_sha256": "0097b59d6e12f61f8342658b930a66fb04e1a55568e61d702530a9e34334a850"
+ },
+ {
+  "cls": "empirical",
+  "rank": 7,
+  "cand_id": "054m53x61y55_56",
+  "stem": "emp_07_054m53x61y55_56",
+  "caption": "v1 residual arc S/N 216 at r = 1.28″, spanning 106°, centred at 8 o'clock; v2.2 θE 0.84″",
+  "v1_segment": {
+   "sn_int": 215.72854094770466,
+   "radius": 1.279118849627187,
+   "az_extent_deg": 106.07589301498793,
+   "theta0": -2.5523480467299144,
+   "rad_width": 0.44033343607485853
+  },
+  "theta_e": 0.8366103213515214,
+  "lens_centre_as": [
+   -0.04787204017054788,
+   0.023893165585549856
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 8,
+  "cand_id": "054m53x62y63_217",
+  "stem": "emp_08_054m53x62y63_217",
+  "caption": "v1 residual arc S/N 216 at r = 0.45″, spanning 211°, centred at 9 o'clock; v2.2 θE 0.48″",
+  "v1_segment": {
+   "sn_int": 216.25766631099938,
+   "radius": 0.45125592850841884,
+   "az_extent_deg": 210.63163387318718,
+   "theta0": -2.885492169501202,
+   "rad_width": 0.43749047782886946
+  },
+  "theta_e": 0.4829101107086525,
+  "lens_centre_as": [
+   -0.027447204558166242,
+   -0.05498349999999999
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x62y63.json",
+  "search_sha256": "7d8cebe0c7d5d47096c01355bce41a4ef85c8caa10f3a08bd7d11f0704fb4b4d"
+ },
+ {
+  "cls": "empirical",
+  "rank": 9,
+  "cand_id": "054m53x59y66_39",
+  "stem": "emp_09_054m53x59y66_39",
+  "caption": "v1 residual arc S/N 290 at r = 1.16″, spanning 69°, centred at 1 o'clock; v2.2 θE 0.77″",
+  "v1_segment": {
+   "sn_int": 290.2158107987331,
+   "radius": 1.1626476341060368,
+   "az_extent_deg": 68.50468859385788,
+   "theta0": 0.8089444988138305,
+   "rad_width": 0.3594882095257795
+  },
+  "theta_e": 0.7693708104341195,
+  "lens_centre_as": [
+   -0.044124804997247156,
+   0.03265374665091648
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x59y66.json",
+  "search_sha256": "405004cc9423cfc357650b600eb3f1e0ffd64e50cb64e620e16cabec3f53bed8"
+ },
+ {
+  "cls": "empirical",
+  "rank": 10,
+  "cand_id": "054m53x62y63_152",
+  "stem": "emp_10_054m53x62y63_152",
+  "caption": "v1 residual arc S/N 692 at r = 0.45″, spanning 210°, centred at 5 o'clock; v2.2 θE 0.73″",
+  "v1_segment": {
+   "sn_int": 691.8436179655218,
+   "radius": 0.4506505056446342,
+   "az_extent_deg": 209.70555306857477,
+   "theta0": -0.9905142902253705,
+   "rad_width": 0.4412067379434855
+  },
+  "theta_e": 0.7329607258809334,
+  "lens_centre_as": [
+   -0.01794760651149232,
+   0.05498349999999999
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x62y63.json",
+  "search_sha256": "7d8cebe0c7d5d47096c01355bce41a4ef85c8caa10f3a08bd7d11f0704fb4b4d"
+ },
+ {
+  "cls": "empirical",
+  "rank": 11,
+  "cand_id": "054m53x59y63_47",
+  "stem": "emp_11_054m53x59y63_47",
+  "caption": "v1 residual arc S/N 271 at r = 1.15″, spanning 150°, centred at 1 o'clock; v2.2 θE 0.49″",
+  "v1_segment": {
+   "sn_int": 270.64075562375683,
+   "radius": 1.1469812251169809,
+   "az_extent_deg": 149.7667810893404,
+   "theta0": 1.0621698771390526,
+   "rad_width": 0.5551106076071548
+  },
+  "theta_e": 0.48716615506472954,
+  "lens_centre_as": [
+   0.054983499999982546,
+   0.035247217989304185
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\search-054m53x59y63.json",
+  "search_sha256": "366170b49046031aa78f79201f8792c936d4fb215315736be937f7ff6315105d"
+ },
+ {
+  "cls": "empirical",
+  "rank": 12,
+  "cand_id": "054m53x61y59_221",
+  "stem": "emp_12_054m53x61y59_221",
+  "caption": "v1 residual arc S/N 358 at r = 0.40″, spanning 186°, centred at 12 o'clock; v2.2 θE 0.57″",
+  "v1_segment": {
+   "sn_int": 358.0325832893458,
+   "radius": 0.40499744714463654,
+   "az_extent_deg": 186.129689800244,
+   "theta0": 1.368014808152712,
+   "rad_width": 0.3996888332901821
+  },
+  "theta_e": 0.5692731133590521,
+  "lens_centre_as": [
+   -0.013099200990395545,
+   0.02466787901030408
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x61y59.json",
+  "search_sha256": "0097b59d6e12f61f8342658b930a66fb04e1a55568e61d702530a9e34334a850"
+ },
+ {
+  "cls": "empirical",
+  "rank": 13,
+  "cand_id": "054m53x61y55_144",
+  "stem": "emp_13_054m53x61y55_144",
+  "caption": "v1 residual arc S/N 250 at r = 0.73″, spanning 77°, centred at 3 o'clock; v2.2 θE 0.35″",
+  "v1_segment": {
+   "sn_int": 250.025728118888,
+   "radius": 0.7314890494952481,
+   "az_extent_deg": 76.74162063699315,
+   "theta0": -0.147264120166422,
+   "rad_width": 0.3380476459852526
+  },
+  "theta_e": 0.34626875580518807,
+  "lens_centre_as": [
+   -0.05498349999849527,
+   -0.013652933860633862
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 14,
+  "cand_id": "054m53x59y61_69",
+  "stem": "emp_14_054m53x59y61_69",
+  "caption": "v1 residual arc S/N 824 at r = 0.94″, spanning 360°, centred at 11 o'clock; v2.2 θE 0.96″",
+  "v1_segment": {
+   "sn_int": 823.7996765062258,
+   "radius": 0.9390979371710602,
+   "az_extent_deg": 359.71674035892096,
+   "theta0": 1.9337923695729835,
+   "rad_width": 1.2789051292029152
+  },
+  "theta_e": 0.9585086674454685,
+  "lens_centre_as": [
+   0.05498340484407434,
+   -0.05498349999999999
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\search-054m53x59y61.json",
+  "search_sha256": "ed97e69b3c995c52dc5c08986ad2119b3dd3f1f30838003342b8606ee7cfac2b"
+ },
+ {
+  "cls": "empirical",
+  "rank": 15,
+  "cand_id": "054m53x61y55_160",
+  "stem": "emp_15_054m53x61y55_160",
+  "caption": "v1 residual arc S/N 800 at r = 0.44″, spanning 189°, centred at 3 o'clock; v2.2 θE 0.56″",
+  "v1_segment": {
+   "sn_int": 799.9744827690037,
+   "radius": 0.4409379155327032,
+   "az_extent_deg": 189.21298851446969,
+   "theta0": 0.11226356640362078,
+   "rad_width": 0.44350119721626025
+  },
+  "theta_e": 0.5573656493624908,
+  "lens_centre_as": [
+   0.0548852213836289,
+   0.05498317524356576
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x61y55.json",
+  "search_sha256": "164055f44ff564fbed758328632720ab4363b252529d957ae51e6a1692c488e1"
+ },
+ {
+  "cls": "empirical",
+  "rank": 16,
+  "cand_id": "054m53x61y59_254",
+  "stem": "emp_16_054m53x61y59_254",
+  "caption": "v1 residual arc S/N 224 at r = 0.42″, spanning 188°, centred at 11 o'clock; v2.2 θE 0.53″",
+  "v1_segment": {
+   "sn_int": 224.20214984931366,
+   "radius": 0.4187371573842529,
+   "az_extent_deg": 187.726686009838,
+   "theta0": 2.271035965451569,
+   "rad_width": 0.493702522418331
+  },
+  "theta_e": 0.5297987504866412,
+  "lens_centre_as": [
+   0.05350208988069408,
+   0.05498349999910694
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x61y59.json",
+  "search_sha256": "0097b59d6e12f61f8342658b930a66fb04e1a55568e61d702530a9e34334a850"
+ },
+ {
+  "cls": "empirical",
+  "rank": 17,
+  "cand_id": "054m53x59y61_55",
+  "stem": "emp_17_054m53x59y61_55",
+  "caption": "v1 residual arc S/N 241 at r = 1.22″, spanning 110°, centred at 4 o'clock; v2.2 θE 0.82″",
+  "v1_segment": {
+   "sn_int": 240.9988846978175,
+   "radius": 1.2247689903445282,
+   "az_extent_deg": 110.459793985365,
+   "theta0": -0.4903300161647466,
+   "rad_width": 0.4357527434666856
+  },
+  "theta_e": 0.8224413247542885,
+  "lens_centre_as": [
+   0.054930639931724486,
+   -0.05362311809506475
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\search-054m53x59y61.json",
+  "search_sha256": "ed97e69b3c995c52dc5c08986ad2119b3dd3f1f30838003342b8606ee7cfac2b"
+ },
+ {
+  "cls": "empirical",
+  "rank": 18,
+  "cand_id": "054m53x59y61_47",
+  "stem": "emp_18_054m53x59y61_47",
+  "caption": "v1 residual arc S/N 332 at r = 1.04″, spanning 97°, centred at 11 o'clock; v2.2 θE 0.51″",
+  "v1_segment": {
+   "sn_int": 332.4664997085314,
+   "radius": 1.0408957482439143,
+   "az_extent_deg": 97.28358010794432,
+   "theta0": 2.2671229653861973,
+   "rad_width": 0.4714442854373542
+  },
+  "theta_e": 0.5074136719003648,
+  "lens_centre_as": [
+   0.006027210309523078,
+   0.04401054140160715
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\search-054m53x59y61.json",
+  "search_sha256": "ed97e69b3c995c52dc5c08986ad2119b3dd3f1f30838003342b8606ee7cfac2b"
+ },
+ {
+  "cls": "empirical",
+  "rank": 19,
+  "cand_id": "054m53x61y59_238",
+  "stem": "emp_19_054m53x61y59_238",
+  "caption": "v1 residual arc S/N 238 at r = 0.44″, spanning 202°, centred at 4 o'clock; v2.2 θE 0.50″",
+  "v1_segment": {
+   "sn_int": 238.4096872663614,
+   "radius": 0.43719285159053856,
+   "az_extent_deg": 202.30588052783722,
+   "theta0": -0.3680266135011182,
+   "rad_width": 0.4816836847143077
+  },
+  "theta_e": 0.5016707401447726,
+  "lens_centre_as": [
+   -0.054983499995341974,
+   -0.05498349999999924
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\search-054m53x61y59.json",
+  "search_sha256": "0097b59d6e12f61f8342658b930a66fb04e1a55568e61d702530a9e34334a850"
+ },
+ {
+  "cls": "empirical",
+  "rank": 20,
+  "cand_id": "054m53x57y66_53",
+  "stem": "emp_20_054m53x57y66_53",
+  "caption": "v1 residual arc S/N 262 at r = 1.79″, spanning 65°, centred at 1 o'clock; v2.2 θE 0.93″",
+  "v1_segment": {
+   "sn_int": 262.2668671103612,
+   "radius": 1.7919310845119345,
+   "az_extent_deg": 64.97077851167067,
+   "theta0": 1.0574092014757999,
+   "rad_width": 0.4323960573894582
+  },
+  "theta_e": 0.9291712173280546,
+  "lens_centre_as": [
+   -0.05498349999999999,
+   -0.05498349999999999
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\search-054m53x57y66.json",
+  "search_sha256": "41a98e520e1234055315dd1a2f5256eb876dea9bff0fa70704a7fa4673b9008a"
+ },
+ {
+  "cls": "fallback",
+  "rank": 1,
+  "cand_id": "054m53x63y55_82",
+  "stem": "fal_01_054m53x63y55_82",
+  "caption": "v1 residual arc S/N 385 at r = 0.75″, spanning 68°, centred at 6 o'clock; v2.2 θE 0.39″",
+  "v1_segment": {
+   "sn_int": 384.51143832136256,
+   "radius": 0.754841350956841,
+   "az_extent_deg": 68.07564325906408,
+   "theta0": -1.4577853867637827,
+   "rad_width": 0.35745354366816895
+  },
+  "theta_e": 0.3921579715650889,
+  "lens_centre_as": [
+   0.054854424984806825,
+   0.03403130744504326
+  ],
+  "counter": "FAIL",
+  "search_record": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\search-054m53x63y55.json",
+  "search_sha256": "828c47335f0009a9e4c72269aa6364e0ce013084187741c1fa421308f71499e9"
+ },
+ {
+  "cls": "fallback",
+  "rank": 2,
+  "cand_id": "054m53x64y64_186",
+  "stem": "fal_02_054m53x64y64_186",
+  "caption": "v1 residual arc S/N 441 at r = 0.85″, spanning 73°, centred at 2 o'clock; v2.2 θE 0.40″",
+  "v1_segment": {
+   "sn_int": 441.1531234914619,
+   "radius": 0.8468806358829588,
+   "az_extent_deg": 73.43173973641505,
+   "theta0": 0.7031655363906197,
+   "rad_width": 0.39689371668301276
+  },
+  "theta_e": 0.39502413127056507,
+  "lens_centre_as": [
+   -0.017361821659825572,
+   -0.006160819912976618
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\search-054m53x64y64.json",
+  "search_sha256": "d50ad4302c1a18703fb6ef7a95db6769f54230ab21256b17443e4f54752a6d2b"
+ },
+ {
+  "cls": "fallback",
+  "rank": 3,
+  "cand_id": "054m53x60y55_105",
+  "stem": "fal_03_054m53x60y55_105",
+  "caption": "v1 residual arc S/N 248 at r = 0.68″, spanning 72°, centred at 11 o'clock; v2.2 θE 0.37″",
+  "v1_segment": {
+   "sn_int": 248.37296480387883,
+   "radius": 0.6831750135937915,
+   "az_extent_deg": 71.95788151604651,
+   "theta0": 2.0799130003432618,
+   "rad_width": 0.32691242984811775
+  },
+  "theta_e": 0.36602161854377474,
+  "lens_centre_as": [
+   -0.05498027665417484,
+   0.038545026339370174
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x60y55.json",
+  "search_sha256": "e817a04fd9f9178f0f9d5267ebcf2a1769577a562d194ec7ef442f1ff1f81a67"
+ },
+ {
+  "cls": "fallback",
+  "rank": 4,
+  "cand_id": "054m53x58y56_21",
+  "stem": "fal_04_054m53x58y56_21",
+  "caption": "v1 residual arc S/N 236 at r = 1.56″, spanning 106°, centred at 5 o'clock; v2.2 θE 1.19″",
+  "v1_segment": {
+   "sn_int": 236.43821462776427,
+   "radius": 1.5614491398914687,
+   "az_extent_deg": 106.10127532123572,
+   "theta0": -0.9390403737176202,
+   "rad_width": 0.8637326120004637
+  },
+  "theta_e": 1.1934100407193973,
+  "lens_centre_as": [
+   0.05498349999999999,
+   -0.03499448471019894
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\search-054m53x58y56.json",
+  "search_sha256": "b252371f769434829d434701375bf1a33e5f4d4d17945d73621314f65ce5728d"
+ },
+ {
+  "cls": "fallback",
+  "rank": 5,
+  "cand_id": "054m53x63y56_161",
+  "stem": "fal_05_054m53x63y56_161",
+  "caption": "v1 residual arc S/N 557 at r = 0.47″, spanning 197°, centred at 4 o'clock; v2.2 θE 0.51″",
+  "v1_segment": {
+   "sn_int": 557.4611534612791,
+   "radius": 0.4709375324162747,
+   "az_extent_deg": 196.83886801994845,
+   "theta0": -0.4061511209288548,
+   "rad_width": 0.5596617715642965
+  },
+  "theta_e": 0.5080706415083116,
+  "lens_centre_as": [
+   0.05498349999999985,
+   -0.0549834999999999
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac3_refused\\search-054m53x63y56.json",
+  "search_sha256": "61557b28a6f47cc2a2b78a5de9d32a854c8baa5d3410120ec5c59501c5bf85a0"
+ },
+ {
+  "cls": "fallback",
+  "rank": 6,
+  "cand_id": "054m53x58y64_168",
+  "stem": "fal_06_054m53x58y64_168",
+  "caption": "v1 residual arc S/N 284 at r = 0.71″, spanning 78°, centred at 11 o'clock; v2.2 θE 0.40″",
+  "v1_segment": {
+   "sn_int": 284.46667510998657,
+   "radius": 0.7105635963952367,
+   "az_extent_deg": 77.60429320817666,
+   "theta0": 2.288846682105922,
+   "rad_width": 0.3197800629111316
+  },
+  "theta_e": 0.400771670362219,
+  "lens_centre_as": [
+   -0.05040856316224101,
+   -0.0030305841667245333
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x58y64.json",
+  "search_sha256": "e151c0d776f33e947bfc8af7999dd49d9041d64e49a2d4a00ec040387115a36e"
+ },
+ {
+  "cls": "fallback",
+  "rank": 7,
+  "cand_id": "054m53x60y63_226",
+  "stem": "fal_07_054m53x60y63_226",
+  "caption": "v1 residual arc S/N 472 at r = 0.70″, spanning 97°, centred at 8 o'clock; v2.2 θE 0.28″",
+  "v1_segment": {
+   "sn_int": 472.24578816218747,
+   "radius": 0.6984412425047387,
+   "az_extent_deg": 96.58626424627144,
+   "theta0": -2.8752672980669103,
+   "rad_width": 0.34627488943852386
+  },
+  "theta_e": 0.2798718818207878,
+  "lens_centre_as": [
+   0.05419351860283793,
+   0.011628910285791633
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x60y63.json",
+  "search_sha256": "b2cb848e7876dd5a830fae98c458f4aceca088715a48d395ec45d65d1a7ba67f"
+ },
+ {
+  "cls": "fallback",
+  "rank": 8,
+  "cand_id": "054m53x60y60_200",
+  "stem": "fal_08_054m53x60y60_200",
+  "caption": "v1 residual arc S/N 535 at r = 0.45″, spanning 204°, centred at 12 o'clock; v2.2 θE 0.43″",
+  "v1_segment": {
+   "sn_int": 534.6128026902695,
+   "radius": 0.4487739806081504,
+   "az_extent_deg": 204.00870761686187,
+   "theta0": 1.3210965437883335,
+   "rad_width": 0.5581423757523507
+  },
+  "theta_e": 0.42980698011926016,
+  "lens_centre_as": [
+   0.05498349999999999,
+   0.05498349999999999
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x60y60.json",
+  "search_sha256": "17ea3eeefbb885557900168f65bae48cccb5b4eb72205567ce180d692031b3d5"
+ },
+ {
+  "cls": "fallback",
+  "rank": 9,
+  "cand_id": "054m53x63y61_110",
+  "stem": "fal_09_054m53x63y61_110",
+  "caption": "v1 residual arc S/N 1001 at r = 0.66″, spanning 248°, centred at 9 o'clock; v2.2 θE 0.94″",
+  "v1_segment": {
+   "sn_int": 1000.6339493350599,
+   "radius": 0.6605992749298369,
+   "az_extent_deg": 247.53872864502674,
+   "theta0": -2.918487572294487,
+   "rad_width": 0.6684171730558234
+  },
+  "theta_e": 0.9375977964984146,
+  "lens_centre_as": [
+   0.002814578168528597,
+   0.010447207987345816
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_63y61\\search-054m53x63y61.json",
+  "search_sha256": "71de905482a872623c600c57a7eb63ea400f2934f0765855602ed163a5cfb7aa"
+ },
+ {
+  "cls": "fallback",
+  "rank": 10,
+  "cand_id": "054m53x58y55_16",
+  "stem": "fal_10_054m53x58y55_16",
+  "caption": "v1 residual arc S/N 1037 at r = 0.45″, spanning 203°, centred at 11 o'clock; v2.2 θE 0.64″",
+  "v1_segment": {
+   "sn_int": 1036.8501128580342,
+   "radius": 0.45132103713656657,
+   "az_extent_deg": 203.28225262604076,
+   "theta0": 2.0908530280981714,
+   "rad_width": 0.4715907335394782
+  },
+  "theta_e": 0.6440492864241931,
+  "lens_centre_as": [
+   0.01943098489180312,
+   0.05490825246629111
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\search-054m53x58y55.json",
+  "search_sha256": "cc3e78f26f41c08f39b6d70b5db3d6091fb303c04b8f64a42d130e1e1882bfb9"
+ },
+ {
+  "cls": "fallback",
+  "rank": 11,
+  "cand_id": "054m53x61y63_221",
+  "stem": "fal_11_054m53x61y63_221",
+  "caption": "v1 residual arc S/N 279 at r = 1.35″, spanning 85°, centred at 12 o'clock; v2.2 θE 1.03″",
+  "v1_segment": {
+   "sn_int": 279.31919820488514,
+   "radius": 1.3533232095849879,
+   "az_extent_deg": 85.13576125774928,
+   "theta0": 1.4622378411137347,
+   "rad_width": 0.5304735533795034
+  },
+  "theta_e": 1.0285432444607672,
+  "lens_centre_as": [
+   -0.024728115342087867,
+   -0.05498349999772027
+  ],
+  "counter": "MERGED",
+  "search_record": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\search-054m53x61y63.json",
+  "search_sha256": "4000d47ca0b3292a47a976860129e724effb6194280179e2d880407b61fc3317"
+ },
+ {
+  "cls": "fallback",
+  "rank": 12,
+  "cand_id": "054m53x58y64_90",
+  "stem": "fal_12_054m53x58y64_90",
+  "caption": "v1 residual arc S/N 652 at r = 1.00″, spanning 105°, centred at 1 o'clock; v2.2 θE 0.52″",
+  "v1_segment": {
+   "sn_int": 652.1564364615252,
+   "radius": 1.0035099318258043,
+   "az_extent_deg": 105.3792154148661,
+   "theta0": 0.9908939171572266,
+   "rad_width": 0.41649600030512746
+  },
+  "theta_e": 0.5165221596312994,
+  "lens_centre_as": [
+   0.05407328951639839,
+   0.05007042603135612
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x58y64.json",
+  "search_sha256": "e151c0d776f33e947bfc8af7999dd49d9041d64e49a2d4a00ec040387115a36e"
+ },
+ {
+  "cls": "fallback",
+  "rank": 13,
+  "cand_id": "054m53x59y58_73",
+  "stem": "fal_13_054m53x59y58_73",
+  "caption": "v1 residual arc S/N 369 at r = 0.44″, spanning 217°, centred at 10 o'clock; v2.2 θE 1.95″",
+  "v1_segment": {
+   "sn_int": 369.12126976896934,
+   "radius": 0.4356735037410995,
+   "az_extent_deg": 217.42310699902615,
+   "theta0": 2.668143794143768,
+   "rad_width": 0.5166865981724409
+  },
+  "theta_e": 1.9456260435929031,
+  "lens_centre_as": [
+   0.054983496169449725,
+   0.0549834999726027
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x59y58.json",
+  "search_sha256": "4814326c3e2d87be93c47d309642924e2e54a0cb08a129960f938b454b57c2f3"
+ },
+ {
+  "cls": "fallback",
+  "rank": 14,
+  "cand_id": "054m53x61y54_10",
+  "stem": "fal_14_054m53x61y54_10",
+  "caption": "v1 search record for this skycell is not on disk, so no segment is drawn; v2.2 θE 0.44″",
+  "v1_segment": null,
+  "theta_e": 0.44082617914799915,
+  "lens_centre_as": [
+   0.044835509380116635,
+   0.054982845371436176
+  ],
+  "counter": "NOT_TESTABLE",
+  "search_record": null,
+  "search_sha256": null
+ },
+ {
+  "cls": "fallback",
+  "rank": 15,
+  "cand_id": "054m53x64y57_176",
+  "stem": "fal_15_054m53x64y57_176",
+  "caption": "v1 residual arc S/N 814 at r = 0.42″, spanning 256°, centred at 7 o'clock; v2.2 θE 0.56″",
+  "v1_segment": {
+   "sn_int": 813.8405368646498,
+   "radius": 0.42187817704634173,
+   "az_extent_deg": 256.3105366348725,
+   "theta0": -1.9411146050894876,
+   "rad_width": 0.45678661843809426
+  },
+  "theta_e": 0.5557467387437214,
+  "lens_centre_as": [
+   -0.054983495760412726,
+   0.05487275775687596
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\search-054m53x64y57.json",
+  "search_sha256": "d1043ef2e00474d414cd54c29149d34eb6445a7435f18f5eb859a7e0ee23c3b7"
+ },
+ {
+  "cls": "fallback",
+  "rank": 16,
+  "cand_id": "054m53x59y58_81",
+  "stem": "fal_16_054m53x59y58_81",
+  "caption": "v1 residual arc S/N 322 at r = 0.74″, spanning 93°, centred at 4 o'clock; v2.2 θE 0.40″",
+  "v1_segment": {
+   "sn_int": 321.8552779826952,
+   "radius": 0.7406202542376172,
+   "az_extent_deg": 93.48443914433349,
+   "theta0": -0.6247260785833355,
+   "rad_width": 0.2885346126937909
+  },
+  "theta_e": 0.39691027849247684,
+  "lens_centre_as": [
+   0.002294832888156895,
+   -0.05498349892574577
+  ],
+  "counter": "PASS",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\search-054m53x59y58.json",
+  "search_sha256": "4814326c3e2d87be93c47d309642924e2e54a0cb08a129960f938b454b57c2f3"
+ },
+ {
+  "cls": "fallback",
+  "rank": 17,
+  "cand_id": "054m53x61y60_187",
+  "stem": "fal_17_054m53x61y60_187",
+  "caption": "v1 residual arc S/N 852 at r = 0.51″, spanning 360°, centred at 9 o'clock; v2.2 θE 0.56″",
+  "v1_segment": {
+   "sn_int": 852.3772074307464,
+   "radius": 0.5128909103777638,
+   "az_extent_deg": 359.78572907863975,
+   "theta0": 3.0666378052402723,
+   "rad_width": 0.5915497834861437
+  },
+  "theta_e": 0.561373281133247,
+  "lens_centre_as": [
+   -0.012431490131521037,
+   -0.05213183981754363
+  ],
+  "counter": "PASS",
+  "search_record": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\search-054m53x61y60.json",
+  "search_sha256": "0bb08b8a6d975a6b63a290ccab29b030481d35d7065188ddf40603b8e425e674"
+ },
+ {
+  "cls": "fallback",
+  "rank": 18,
+  "cand_id": "054m53x64y56_74",
+  "stem": "fal_18_054m53x64y56_74",
+  "caption": "v1 residual arc S/N 342 at r = 0.86″, spanning 107°, centred at 8 o'clock; v2.2 θE 2.00″",
+  "v1_segment": {
+   "sn_int": 341.7826771806127,
+   "radius": 0.8609529109278963,
+   "az_extent_deg": 107.1006258467551,
+   "theta0": -2.704395987107548,
+   "rad_width": 0.4642351633151415
+  },
+  "theta_e": 2.001465207961566,
+  "lens_centre_as": [
+   0.044225574633592224,
+   -0.0549834993468722
+  ],
+  "counter": "FAIL",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\search-054m53x64y56.json",
+  "search_sha256": "8b8d1d8595384bacd5bd9ef848f29244aee3b189ca60b2269a996dd88bc720f0"
+ },
+ {
+  "cls": "fallback",
+  "rank": 19,
+  "cand_id": "054m53x64y59_145",
+  "stem": "fal_19_054m53x64y59_145",
+  "caption": "v1 residual arc S/N 320 at r = 0.88″, spanning 94°, centred at 9 o'clock; v2.2 θE 0.35″",
+  "v1_segment": {
+   "sn_int": 319.7320091796313,
+   "radius": 0.8755684597290745,
+   "az_extent_deg": 94.30732765285507,
+   "theta0": 3.0751969805377692,
+   "rad_width": 0.4130780086823127
+  },
+  "theta_e": 0.34844200730755187,
+  "lens_centre_as": [
+   0.05498349997810371,
+   -0.054956876375075715
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\search-054m53x64y59.json",
+  "search_sha256": "60ebf5e96ab3ccfa997eab61edffe6a59f05cf41ed1daeb9ade6eccd7b27ecd3"
+ },
+ {
+  "cls": "fallback",
+  "rank": 20,
+  "cand_id": "054m53x57y65_87",
+  "stem": "fal_20_054m53x57y65_87",
+  "caption": "v1 residual arc S/N 205 at r = 0.90″, spanning 102°, centred at 7 o'clock; v2.2 θE 0.58″",
+  "v1_segment": {
+   "sn_int": 204.88104386305275,
+   "radius": 0.9039308676928706,
+   "az_extent_deg": 102.45797753076762,
+   "theta0": -2.271757522016324,
+   "rad_width": 0.3593609811484213
+  },
+  "theta_e": 0.5799738091028593,
+  "lens_centre_as": [
+   -0.0377729267175111,
+   0.045531463838537505
+  ],
+  "counter": "MERGED",
+  "search_record": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\search-054m53x57y65.json",
+  "search_sha256": "50538bd08c8f166cfb2376ae8fcff2be4fa332f1bb3936d081ea64f039ec719b"
+ }
+]

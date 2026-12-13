@@ -1,0 +1,186 @@
+{
+ "frozen_utc": "2026-12-12T20:01:03Z",
+ "s_sys_chosen": 0.5,
+ "s_sys_rule": "Amended rule (freeze v2, before any held-out scoring): the smallest S_SYS meeting null_excl <= 0.05 and ... (see choose_s)",
+ "supersedes": {
+  "file": "<HOME>\\Documents\\GitHub\\orb-skills\\.claude\\worktrees\\sleepy-turing-122f40\\experiments\\roman-fullfield-lens-search\\frontier\\B2\\FREEZE_v1_superseded.json",
+  "sha256": "0db47967e7120e4742ee94d9eb20f3f4e5661da4eb9c5469db9f51b12a9adf9c",
+  "reason": "v1 fallback 'largest S_SYS' chose the worst LOCO value; amended before any held-out scoring"
+ },
+ "loco_table": [
+  {
+   "s_sys": 0.0,
+   "null_excl": 0.15555555555555556,
+   "cov68": 0.48518518518518516,
+   "median_pull": 0.9010440305688021,
+   "power_2pc": 0.24444444444444444,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.0,
+     "cov68": 0.5333333333333333
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.7666666666666667
+    },
+    "054m53x62y57": {
+     "null_excl": 0.4666666666666667,
+     "cov68": 0.15555555555555556
+    }
+   }
+  },
+  {
+   "s_sys": 0.1,
+   "null_excl": 0.14444444444444443,
+   "cov68": 0.48518518518518516,
+   "median_pull": 0.9097587871649906,
+   "power_2pc": 0.25555555555555554,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.0,
+     "cov68": 0.5555555555555556
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.7444444444444445
+    },
+    "054m53x62y57": {
+     "null_excl": 0.43333333333333335,
+     "cov68": 0.15555555555555556
+    }
+   }
+  },
+  {
+   "s_sys": 0.2,
+   "null_excl": 0.13333333333333333,
+   "cov68": 0.4962962962962963,
+   "median_pull": 0.8768635014113619,
+   "power_2pc": 0.24444444444444444,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.0,
+     "cov68": 0.5888888888888889
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.7444444444444445
+    },
+    "054m53x62y57": {
+     "null_excl": 0.4,
+     "cov68": 0.15555555555555556
+    }
+   }
+  },
+  {
+   "s_sys": 0.3,
+   "null_excl": 0.13333333333333333,
+   "cov68": 0.5259259259259259,
+   "median_pull": 0.8273931751803074,
+   "power_2pc": 0.23333333333333334,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.0,
+     "cov68": 0.6444444444444445
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.7666666666666667
+    },
+    "054m53x62y57": {
+     "null_excl": 0.4,
+     "cov68": 0.16666666666666666
+    }
+   }
+  },
+  {
+   "s_sys": 0.5,
+   "null_excl": 0.13333333333333333,
+   "cov68": 0.5333333333333333,
+   "median_pull": 1.0762985550524373,
+   "power_2pc": 0.2222222222222222,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.0,
+     "cov68": 0.5444444444444444
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.8888888888888888
+    },
+    "054m53x62y57": {
+     "null_excl": 0.4,
+     "cov68": 0.16666666666666666
+    }
+   }
+  },
+  {
+   "s_sys": 0.75,
+   "null_excl": 0.17777777777777778,
+   "cov68": 0.37407407407407406,
+   "median_pull": 2.0457773098701217,
+   "power_2pc": 0.37777777777777777,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.1,
+     "cov68": 0.3
+    },
+    "054m53x61y61": {
+     "null_excl": 0.0,
+     "cov68": 0.7444444444444445
+    },
+    "054m53x62y57": {
+     "null_excl": 0.43333333333333335,
+     "cov68": 0.07777777777777778
+    }
+   }
+  },
+  {
+   "s_sys": 1.0,
+   "null_excl": 0.3888888888888889,
+   "cov68": 0.2,
+   "median_pull": 3.542846221566216,
+   "power_2pc": 0.6111111111111112,
+   "per_cell": {
+    "054m53x60y62": {
+     "null_excl": 0.5666666666666667,
+     "cov68": 0.07777777777777778
+    },
+    "054m53x61y61": {
+     "null_excl": 0.03333333333333333,
+     "cov68": 0.5111111111111111
+    },
+    "054m53x62y57": {
+     "null_excl": 0.5666666666666667,
+     "cov68": 0.011111111111111112
+    }
+   }
+  }
+ ],
+ "n_loco_per_rate": 30,
+ "loco_rates": [
+  0.0,
+  0.01,
+  0.02,
+  0.05
+ ],
+ "training_hosts": {
+  "054m53x60y62": 530,
+  "054m53x61y61": 779,
+  "054m53x62y57": 232
+ },
+ "bank_injections": {
+  "054m53x60y62": 2120,
+  "054m53x61y61": 3116,
+  "054m53x62y57": 928
+ },
+ "sha256": {
+  "frozen_model.json": "aff0122fffcfbf39aeba66e4e5ac10b6f7acbc9e9064d53db1b211e9f51c52d2",
+  "b2core.py": "223081c80c1e15cae8a37835ae5890cf35e92190a01f0b308f322c05b56f94e6",
+  "estimator.py": "3621cf097b15b7100b515113d29611417859b94280bce315ec1d01b62b097799",
+  "mocks.py": "d441ad3d9c3a8f7ed9297b572ad5a070cccd9dce294346c1a5fc986ca31df6e4",
+  "run_cell.py": "4f4fd91b9df96156f16b0eb92f6b9ab3241faec8ec32012fcaf2413698ed2130",
+  "train_and_freeze.py": "1a277d9ada5fafb84ef44e057580600ef852247201deee4c1840a009b4e47001"
+ },
+ "predeclaration_sha256": "e901a36ca377d88a83e54ac4349f88fc4e6d8648e50d53f0e307e1858a6b8374",
+ "seconds": 1.8540446758270264
+}

@@ -1,0 +1,19 @@
+# Edge-lost v1 flags 054m53x56y66_128 and 054m53x60y55_226: v2.2 scoring, predeclaration (13 Dec 2026), instructed by Ops
+
+Written **before** any pixel is read or any score is run. The lens lead commits it; the worker that wrote it does not commit.
+
+**Why these two hosts.** EDGE_COVERAGE (12 Dec) found 6 v1 flags within 83 px of a skycell edge, all with an empty review cutout. Four are duplicates of a flag scored in the neighbouring cell. These two are not: each sits 73-75 px from its own cell's edge, and in the overlapping neighbour it falls just outside v1's HOST_MAG <= 22.0 cut (054m53x56y66_128 is kron 22.01 in 054m53x57y66; 054m53x60y55_226 is kron 21.995 in its own cell, and the neighbour 054m53x60y56's catalogue is not local, so the neighbour-side reason is UNVERIFIED). So neither was ever scored by v2.2. They are picked because they were missed, not because of any score, so there is no score-based selection effect; they are the complete set of genuinely unreviewed edge flags in the 105 cells EDGE_COVERAGE counted.
+
+**What is run, per host.**
+1. Pixels: one fresh 167 px stamp (half 83, the review-NPZ size) of all five bands, data **and** err, ranged-read from the public Roman L3 coadd of the neighbouring cell that fits the box, by `batch_cutouts.py`'s route (`rangecut` HTTP range reads under `fetch.py`'s policy). No whole coadd is fetched.
+   - 054m53x56y66_128 is cut from **054m53x57y66** at (x, y) = (4924.26 - 4800, 2807.55), about 124 px inside its -x edge. The centre is that cell's own F146 catalogue centroid for the same object (local catalogue), falling back to the 4800 px index shift if the object is not found within 1.0".
+   - 054m53x60y55_226 is cut from **054m53x60y56** at (4799.13, 4925.86 - 4800), about 126 px inside its -y edge. That catalogue is not local, so the centre is the own-cell centroid shifted by 4800 px (measured grid residual < 0.03 px, EDGE_COVERAGE section 1).
+   - The stack plane is `batch_cutouts.stack_from` (cell.py's inverse-variance F106+F146+F158 stack).
+2. PSF and noise: 054m53x57y66 has a cell context cache (`v2work/ctx_054m53x57y66`), so its **cached empirical PSF and noise** are used. 054m53x60y56 has none, so it gets the r2 **PSF-fallback**: a Gaussian at the FWHM recorded in that cell's v1 search summary, with default noise (UNVERIFIED calibration). Each result is labelled with its PSF kind.
+3. Scorer: the frozen v2.2 cascade, `v2core.cascade` as committed (VERSION v2.2, T_GATE = 0): stage 1, and the D7 5-jitter ensemble if stage 1 is gated. No code, threshold or setting is changed.
+4. **Primary result (the addendum value):** the r2 route exactly, so the numbers are comparable with r2: `ranked_v22.FallbackNpzContext` on the stamp's science and stack planes (err from the stamp's own sky scatter, as for every NPZ-scored r2 record), at the catalogue sub-pixel centre (D5).
+5. **Report only:** the same cascade with the stamp's real err planes in place of the sky-scatter err (same PSF and noise). This is not the addendum value; it shows how much the err model moves the score.
+
+**What is reported, per host.** Before: unscored (r2 group `not_scored`, `npz_incomplete`). After: gated, stage-1 dBIC, D7 ensemble median dBIC, theta_E, counter-image LLR, multiply-imaged, colour, tangential and curvature results, PSF kind, the cell and pixel position used, and the stamp's sha256. Also, report only: where the median would sit in the r2 PSF group of the same kind (empirical for 57y66, fallback for 60y56), and whether it is above or below D8's frozen T = 5000. The r2 list is **not** edited or re-ranked, and nothing here is a detection claim (v2.2 is an ensemble feature after D8).
+
+**Fixed now.** These go in as two dated addendum rows (before: unscored; after: the primary v2.2 values) in the edge-coverage closeout. If a stamp cannot be read, or the cascade errors, the row says so with the error and no score; that is reported, not retried with different settings.

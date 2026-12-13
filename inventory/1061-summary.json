@@ -1,0 +1,222 @@
+{
+ "utc": "2026-12-11T00:23:01.717120+00:00",
+ "source": "https://mast.stsci.edu/search/roman/api/v0.1/search",
+ "program": "1061",
+ "totalResults": 2858,
+ "rows": 2858,
+ "rows_sha256": "728a098b96d6e474150cb3d7809de8cbfbc018c21578ac4cd56ff3428f07d73c",
+ "groups": [
+  {
+   "level": "1, 2",
+   "category": "detector",
+   "filter": "GRISM",
+   "fileTypes": {
+    "Science WFI Level 2": 324
+   }
+  },
+  {
+   "level": "1, 2, 4",
+   "category": "detector",
+   "filter": "F062",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L2 Product": 648
+   }
+  },
+  {
+   "level": "1, 2, 4",
+   "category": "detector",
+   "filter": "F106",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L2 Product": 324
+   }
+  },
+  {
+   "level": "1, 2, 4",
+   "category": "detector",
+   "filter": "F146",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L2 Product": 324
+   }
+  },
+  {
+   "level": "1, 2, 4",
+   "category": "detector",
+   "filter": "F158",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L2 Product": 324
+   }
+  },
+  {
+   "level": "1, 2, 4",
+   "category": "detector",
+   "filter": "F213",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L2 Product": 324
+   }
+  },
+  {
+   "level": "3, 4",
+   "category": "skycell",
+   "filter": "F062",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L3 Product": 118
+   }
+  },
+  {
+   "level": "3, 4",
+   "category": "skycell",
+   "filter": "F106",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L3 Product": 118
+   }
+  },
+  {
+   "level": "3, 4",
+   "category": "skycell",
+   "filter": "F146",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L3 Product": 118
+   }
+  },
+  {
+   "level": "3, 4",
+   "category": "skycell",
+   "filter": "F158",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L3 Product": 118
+   }
+  },
+  {
+   "level": "3, 4",
+   "category": "skycell",
+   "filter": "F213",
+   "fileTypes": {
+    "Science WFI Level 4 Segmentation Map L3 Product": 118
+   }
+  }
+ ],
+ "skycell_datasets": 590,
+ "skycell_products_sha256": "4f75f9684d58978a276f94aa0a56685480c3018e5b4648127b75c528953a57a4",
+ "skycell_product_totals": {
+  "f062_asn": {
+   "files": 118,
+   "bytes": 957963
+  },
+  "f062_cat": {
+   "files": 118,
+   "bytes": 250930805
+  },
+  "f062_coadd": {
+   "files": 118,
+   "bytes": 46340179751
+  },
+  "f062_preview": {
+   "files": 118,
+   "bytes": 218028547
+  },
+  "f062_segm": {
+   "files": 118,
+   "bytes": 9235583095
+  },
+  "f062_thumb": {
+   "files": 118,
+   "bytes": 11362049
+  },
+  "f106_asn": {
+   "files": 118,
+   "bytes": 541475
+  },
+  "f106_cat": {
+   "files": 118,
+   "bytes": 200732901
+  },
+  "f106_coadd": {
+   "files": 118,
+   "bytes": 45905066904
+  },
+  "f106_preview": {
+   "files": 118,
+   "bytes": 208675404
+  },
+  "f106_segm": {
+   "files": 118,
+   "bytes": 9231250739
+  },
+  "f106_thumb": {
+   "files": 118,
+   "bytes": 10663757
+  },
+  "f146_asn": {
+   "files": 118,
+   "bytes": 541475
+  },
+  "f146_cat": {
+   "files": 118,
+   "bytes": 262857329
+  },
+  "f146_coadd": {
+   "files": 118,
+   "bytes": 45904344964
+  },
+  "f146_preview": {
+   "files": 118,
+   "bytes": 169112281
+  },
+  "f146_segm": {
+   "files": 118,
+   "bytes": 9254741523
+  },
+  "f146_thumb": {
+   "files": 118,
+   "bytes": 10103932
+  },
+  "f158_asn": {
+   "files": 118,
+   "bytes": 541475
+  },
+  "f158_cat": {
+   "files": 118,
+   "bytes": 206773146
+  },
+  "f158_coadd": {
+   "files": 118,
+   "bytes": 45901834318
+  },
+  "f158_preview": {
+   "files": 118,
+   "bytes": 186982210
+  },
+  "f158_segm": {
+   "files": 118,
+   "bytes": 9239389968
+  },
+  "f158_thumb": {
+   "files": 118,
+   "bytes": 10304053
+  },
+  "f213_asn": {
+   "files": 118,
+   "bytes": 541475
+  },
+  "f213_cat": {
+   "files": 118,
+   "bytes": 100030766
+  },
+  "f213_coadd": {
+   "files": 118,
+   "bytes": 45897827491
+  },
+  "f213_preview": {
+   "files": 118,
+   "bytes": 249193850
+  },
+  "f213_segm": {
+   "files": 118,
+   "bytes": 9208545935
+  },
+  "f213_thumb": {
+   "files": 118,
+   "bytes": 11828025
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "sersic_n": [
+  0.5,
+  3.0
+ ],
+ "re_src_as_loguniform": [
+  0.03,
+  0.4
+ ],
+ "q_src": [
+  0.3,
+  1.0
+ ],
+ "n_clumps": [
+  0,
+  2
+ ],
+ "clump_frac_total": [
+  0.05,
+  0.3
+ ],
+ "sed": "L003345 arc SED x lambda^(-tilt) power law, tilt ~ N(0.2, 0.7)",
+ "theta_e": "lognormal median 0.85 sigma_ln 0.4 truncated 0.3-2.5 (inject_v3.draw_theta_real)",
+ "mag_f146": [
+  21.5,
+  25.0
+ ],
+ "low_sn_mag_f146": [
+  27.5,
+  28.5
+ ],
+ "seed": "SEED_B + cell index, SEED_B = 20261219"
+}

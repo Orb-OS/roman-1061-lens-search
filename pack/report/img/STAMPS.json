@@ -1,0 +1,322 @@
+[
+ {
+  "cls": "empirical",
+  "rank": 1,
+  "cand_id": "054m53x63y58_66",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x63y58\\054m53x63y58_66.npz",
+  "npz_sha256": "c79e77286e9003e462e7a3ecc96044e6e5974f5e714b841b3f79670fbf3215ae",
+  "stem": "emp_01_054m53x63y58_66"
+ },
+ {
+  "cls": "empirical",
+  "rank": 2,
+  "cand_id": "054m53x61y55_83",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_83.npz",
+  "npz_sha256": "063e7ccf5ad45a07b01a28ec8999a0eeb0240c25b28662bac491ff292f5a6cc6",
+  "stem": "emp_02_054m53x61y55_83"
+ },
+ {
+  "cls": "empirical",
+  "rank": 3,
+  "cand_id": "054m53x61y61_237",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x61y61\\054m53x61y61_237.npz",
+  "npz_sha256": "a3094a1cbab3f5630f70fc864524fc5c2a7d0b03ba2f78488fe87e273c20d592",
+  "stem": "emp_03_054m53x61y61_237"
+ },
+ {
+  "cls": "empirical",
+  "rank": 4,
+  "cand_id": "054m53x61y55_53",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_53.npz",
+  "npz_sha256": "f91c1243aed2ab0ca8cb62bfe3bb2fd2e0976f8d812350517c2c87961039fbae",
+  "stem": "emp_04_054m53x61y55_53"
+ },
+ {
+  "cls": "empirical",
+  "rank": 5,
+  "cand_id": "054m53x61y55_214",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_214.npz",
+  "npz_sha256": "a2aab4d3c94a978fe89ff854212ad2e7f794ebd26371542a50a06c1b4861084d",
+  "stem": "emp_05_054m53x61y55_214"
+ },
+ {
+  "cls": "empirical",
+  "rank": 6,
+  "cand_id": "054m53x61y59_277",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x61y59\\054m53x61y59_277.npz",
+  "npz_sha256": "2d235e54337e1248a777fcd77f4e79771926c11fc180dc59e11d8916d36da7de",
+  "stem": "emp_06_054m53x61y59_277"
+ },
+ {
+  "cls": "empirical",
+  "rank": 7,
+  "cand_id": "054m53x61y55_56",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_56.npz",
+  "npz_sha256": "b208a103a7966c877e4cd9113661e681b8990bf57ea7486b5fd47bfd48465625",
+  "stem": "emp_07_054m53x61y55_56"
+ },
+ {
+  "cls": "empirical",
+  "rank": 8,
+  "cand_id": "054m53x62y63_217",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x62y63\\054m53x62y63_217.npz",
+  "npz_sha256": "8bc0ab26e188e0215ca3015a6a574b89350a38c9e65a942ec8378508254c5420",
+  "stem": "emp_08_054m53x62y63_217"
+ },
+ {
+  "cls": "empirical",
+  "rank": 9,
+  "cand_id": "054m53x59y66_39",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x59y66\\054m53x59y66_39.npz",
+  "npz_sha256": "5a3dfc4b3bce4bde28a71d13752b45ffdc3c710ff01ac1365f736ca3a7a33190",
+  "stem": "emp_09_054m53x59y66_39"
+ },
+ {
+  "cls": "empirical",
+  "rank": 10,
+  "cand_id": "054m53x62y63_152",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x62y63\\054m53x62y63_152.npz",
+  "npz_sha256": "98688943aab55ce81266733c002ca7b854a158f54d65a90dcf840cc944dfb34e",
+  "stem": "emp_10_054m53x62y63_152"
+ },
+ {
+  "cls": "empirical",
+  "rank": 11,
+  "cand_id": "054m53x59y63_47",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\review\\054m53x59y63\\054m53x59y63_47.npz",
+  "npz_sha256": "1b155a8a8fd6407c7565ac962f927301bbaa19e382a2d7562b293234d0392e66",
+  "stem": "emp_11_054m53x59y63_47"
+ },
+ {
+  "cls": "empirical",
+  "rank": 12,
+  "cand_id": "054m53x61y59_221",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x61y59\\054m53x61y59_221.npz",
+  "npz_sha256": "7f260cca11e2692dc8e34d295b369ce39a2e7013a0f875fbe253c5c6ea7868ed",
+  "stem": "emp_12_054m53x61y59_221"
+ },
+ {
+  "cls": "empirical",
+  "rank": 13,
+  "cand_id": "054m53x61y55_144",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_144.npz",
+  "npz_sha256": "d75430a14adadcb082b0bd5eb42f4a87bc1a8248df9db932f4972886a61f8fb3",
+  "stem": "emp_13_054m53x61y55_144"
+ },
+ {
+  "cls": "empirical",
+  "rank": 14,
+  "cand_id": "054m53x59y61_69",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\review\\054m53x59y61\\054m53x59y61_69.npz",
+  "npz_sha256": "2128f5b753b60c828df82c1c377f69c1ccfad872c2994950e60bbcb9b54e1178",
+  "stem": "emp_14_054m53x59y61_69"
+ },
+ {
+  "cls": "empirical",
+  "rank": 15,
+  "cand_id": "054m53x61y55_160",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x61y55\\054m53x61y55_160.npz",
+  "npz_sha256": "a24df746a64ce3fb0d067054a15bd16911575a4957fccc8112b3d9c3d4709771",
+  "stem": "emp_15_054m53x61y55_160"
+ },
+ {
+  "cls": "empirical",
+  "rank": 16,
+  "cand_id": "054m53x61y59_254",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x61y59\\054m53x61y59_254.npz",
+  "npz_sha256": "52a8119946d86ebdac04fdc717200e3e312dbe37a8b572e42c25c018d35429ae",
+  "stem": "emp_16_054m53x61y59_254"
+ },
+ {
+  "cls": "empirical",
+  "rank": 17,
+  "cand_id": "054m53x59y61_55",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\review\\054m53x59y61\\054m53x59y61_55.npz",
+  "npz_sha256": "50f82872d9513727c744e912fbe088c3e41a497bd79c059d43ef8bb4a0d82496",
+  "stem": "emp_17_054m53x59y61_55"
+ },
+ {
+  "cls": "empirical",
+  "rank": 18,
+  "cand_id": "054m53x59y61_47",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac2_refused\\review\\054m53x59y61\\054m53x59y61_47.npz",
+  "npz_sha256": "791416c41c3a5beb31122026948e62eb53b79e22a42692fd079d883e9b03fd0b",
+  "stem": "emp_18_054m53x59y61_47"
+ },
+ {
+  "cls": "empirical",
+  "rank": 19,
+  "cand_id": "054m53x61y59_238",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_v1\\review\\054m53x61y59\\054m53x61y59_238.npz",
+  "npz_sha256": "42188a38b598067bbf03b624031756565bb9b0f276cec2f67c23d4a1e9c7849c",
+  "stem": "emp_19_054m53x61y59_238"
+ },
+ {
+  "cls": "empirical",
+  "rank": 20,
+  "cand_id": "054m53x57y66_53",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac1_refused\\review\\054m53x57y66\\054m53x57y66_53.npz",
+  "npz_sha256": "0f63d9affc3d3b5e10549cdf8e9900a5f58421c9c984ca04b38ad2020ca095a3",
+  "stem": "emp_20_054m53x57y66_53"
+ },
+ {
+  "cls": "fallback",
+  "rank": 1,
+  "cand_id": "054m53x63y55_82",
+  "npz": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\review\\054m53x63y55\\054m53x63y55_82.npz",
+  "npz_sha256": "072e30334ef551853a3c875c9d164a01799a8c9c60c18c4c42141992cf3995df",
+  "stem": "fal_01_054m53x63y55_82"
+ },
+ {
+  "cls": "fallback",
+  "rank": 2,
+  "cand_id": "054m53x64y64_186",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\review\\054m53x64y64\\054m53x64y64_186.npz",
+  "npz_sha256": "d86c3433841dbcea9a338a70ff8fa7d4399bda3a1865922bf48dc466911f9cf4",
+  "stem": "fal_02_054m53x64y64_186"
+ },
+ {
+  "cls": "fallback",
+  "rank": 3,
+  "cand_id": "054m53x60y55_105",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x60y55\\054m53x60y55_105.npz",
+  "npz_sha256": "5caf5a0864116d5dc8d0fe84ea28244cf8e9199205c2033eaeb19b8f1051320c",
+  "stem": "fal_03_054m53x60y55_105"
+ },
+ {
+  "cls": "fallback",
+  "rank": 4,
+  "cand_id": "054m53x58y56_21",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\review\\054m53x58y56\\054m53x58y56_21.npz",
+  "npz_sha256": "e437dc4736ccff27bdd475a25116d9288b29225860d07dd055fabb13a3135f8f",
+  "stem": "fal_04_054m53x58y56_21"
+ },
+ {
+  "cls": "fallback",
+  "rank": 5,
+  "cand_id": "054m53x63y56_161",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_mac3_refused\\review\\054m53x63y56\\054m53x63y56_161.npz",
+  "npz_sha256": "12684071348f9ae814f1a1622c1b00e24ebf1428db1cbf837ff32e0533a7180f",
+  "stem": "fal_05_054m53x63y56_161"
+ },
+ {
+  "cls": "fallback",
+  "rank": 6,
+  "cand_id": "054m53x58y64_168",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x58y64\\054m53x58y64_168.npz",
+  "npz_sha256": "95dc3758749db1aea70c09558cd4233ba5b272939f9de34d31d1e71684b0f14a",
+  "stem": "fal_06_054m53x58y64_168"
+ },
+ {
+  "cls": "fallback",
+  "rank": 7,
+  "cand_id": "054m53x60y63_226",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x60y63\\054m53x60y63_226.npz",
+  "npz_sha256": "4647c653a54f84c2adfc5600f7602f4e52edac33455b388408304edfdd39f1eb",
+  "stem": "fal_07_054m53x60y63_226"
+ },
+ {
+  "cls": "fallback",
+  "rank": 8,
+  "cand_id": "054m53x60y60_200",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x60y60\\054m53x60y60_200.npz",
+  "npz_sha256": "5a176a4bbbbb72d702c402852e3035aae105b3e06d43d5f947ee275290ca7fcc",
+  "stem": "fal_08_054m53x60y60_200"
+ },
+ {
+  "cls": "fallback",
+  "rank": 9,
+  "cand_id": "054m53x63y61_110",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_63y61\\review\\054m53x63y61\\054m53x63y61_110.npz",
+  "npz_sha256": "9bf74eb8e84d3ccb8d1d0deb9534ff5223b20c24959cde55c79df98e0ef0a006",
+  "stem": "fal_09_054m53x63y61_110"
+ },
+ {
+  "cls": "fallback",
+  "rank": 10,
+  "cand_id": "054m53x58y55_16",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\review\\054m53x58y55\\054m53x58y55_16.npz",
+  "npz_sha256": "7cb5351b09c4a72c17f5ce2efbd3f3cb7ab6aaa7bb3d51251b850c32bce11e77",
+  "stem": "fal_10_054m53x58y55_16"
+ },
+ {
+  "cls": "fallback",
+  "rank": 11,
+  "cand_id": "054m53x61y63_221",
+  "npz": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\review\\054m53x61y63\\054m53x61y63_221.npz",
+  "npz_sha256": "d2ea1c2589b5f23820f3ef8eab288f840556a1f9052b412776afc6241ac9a4ee",
+  "stem": "fal_11_054m53x61y63_221"
+ },
+ {
+  "cls": "fallback",
+  "rank": 12,
+  "cand_id": "054m53x58y64_90",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x58y64\\054m53x58y64_90.npz",
+  "npz_sha256": "688788ac29f3d27b0f79e5935d066ea1b4ea5eba30d3dab8675624524645b540",
+  "stem": "fal_12_054m53x58y64_90"
+ },
+ {
+  "cls": "fallback",
+  "rank": 13,
+  "cand_id": "054m53x59y58_73",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x59y58\\054m53x59y58_73.npz",
+  "npz_sha256": "f08b5c15dd4fee0822292482bd1b8c7cc0003d0326344631f7af4c015fb56a1a",
+  "stem": "fal_13_054m53x59y58_73"
+ },
+ {
+  "cls": "fallback",
+  "rank": 14,
+  "cand_id": "054m53x61y54_10",
+  "npz": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\review\\054m53x61y54\\054m53x61y54_10.npz",
+  "npz_sha256": "a73adb4f59c9ebd922cbe84f91c404c4b2666b61c00ed3ec03ad6ba026faed08",
+  "stem": "fal_14_054m53x61y54_10"
+ },
+ {
+  "cls": "fallback",
+  "rank": 15,
+  "cand_id": "054m53x64y57_176",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\review\\054m53x64y57\\054m53x64y57_176.npz",
+  "npz_sha256": "6271042b7026e0351dce01b328117975c44189312e6d7e7717a719fd338e8fab",
+  "stem": "fal_15_054m53x64y57_176"
+ },
+ {
+  "cls": "fallback",
+  "rank": 16,
+  "cand_id": "054m53x59y58_81",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac2_cutouts\\review\\054m53x59y58\\054m53x59y58_81.npz",
+  "npz_sha256": "f30041076137ae0360cc442e7af7ee8b6f32adab0c81728532817bc857015e45",
+  "stem": "fal_16_054m53x59y58_81"
+ },
+ {
+  "cls": "fallback",
+  "rank": 17,
+  "cand_id": "054m53x61y60_187",
+  "npz": "<ARCHIVE>\\02_projects\\astro-imaging\\roman-fullfield-lens-search-20261211\\cutouts\\mac3_cutouts\\review\\054m53x61y60\\054m53x61y60_187.npz",
+  "npz_sha256": "72955ec2ed7203ae6b23697aaa1e553e549ed14166e31e12eb7e35034ac7259b",
+  "stem": "fal_17_054m53x61y60_187"
+ },
+ {
+  "cls": "fallback",
+  "rank": 18,
+  "cand_id": "054m53x64y56_74",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\review\\054m53x64y56\\054m53x64y56_74.npz",
+  "npz_sha256": "c2599f3d370cb119721c12449b2abc64a821d6c20a97158a7149072ca6422325",
+  "stem": "fal_18_054m53x64y56_74"
+ },
+ {
+  "cls": "fallback",
+  "rank": 19,
+  "cand_id": "054m53x64y59_145",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\search_b4\\review\\054m53x64y59\\054m53x64y59_145.npz",
+  "npz_sha256": "e7a168dd4efbcdd5c71e020400d310de6c25f11073a855f10e0dec0e65c4c0c6",
+  "stem": "fal_19_054m53x64y59_145"
+ },
+ {
+  "cls": "fallback",
+  "rank": 20,
+  "cand_id": "054m53x57y65_87",
+  "npz": "<HOME>\\AppData\\Local\\Temp\\claude\\s\\034032520600\\scratchpad\\mac1_cutouts\\review\\054m53x57y65\\054m53x57y65_87.npz",
+  "npz_sha256": "3082848f22855e659ba3bded74ad543cce80b096f5766838bf569f4bc47db8de",
+  "stem": "fal_20_054m53x57y65_87"
+ }
+]

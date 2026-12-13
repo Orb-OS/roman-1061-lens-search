@@ -1,0 +1,64 @@
+@page { size: A4; margin: 20mm 18mm 20mm 18mm;
+  @bottom-center { content: counter(page); font: 9pt "Segoe UI", Arial, sans-serif; color: #555; }
+  @top-right { content: "Roman programme 1061 lens search"; font: 8pt "Segoe UI", Arial, sans-serif; color: #888; } }
+@page :first { @bottom-center { content: none; } @top-right { content: none; } }
+@page wide { size: A4 landscape; margin: 14mm 12mm 16mm 12mm; }
+body { font: 10.5pt/1.45 Georgia, "Times New Roman", serif; color: #111; }
+h1, h2, h3, h4, .cap, figcaption, th, .title { font-family: "Segoe UI", Arial, sans-serif; }
+h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
+h2 { font-size: 16pt; margin: 18pt 0 6pt; border-bottom: 1px solid #bbb; padding-bottom: 3pt; break-after: avoid; }
+h2.nonum, h3.nonum { border: none; }
+h2.pagebreak, .pagebreak { break-before: page; }
+h3 { font-size: 12pt; margin: 12pt 0 4pt; break-after: avoid; }
+h4 { font-size: 10.5pt; margin: 8pt 0 2pt; break-after: avoid; }
+.num { display: inline-block; min-width: 2.2em; color: #355; }
+p { margin: 0 0 6pt; text-align: justify; hyphens: auto; }
+ul, ol { margin: 0 0 6pt 0; padding-left: 1.4em; }
+li { margin: 1pt 0; }
+code { font: 9pt Consolas, monospace; background: #f3f3f3; padding: 0 2px; }
+strong { font-weight: 600; }
+figure { margin: 8pt 0 10pt; break-inside: avoid; }
+figcaption { font-size: 8.5pt; color: #333; margin: 3pt 0; }
+table { border-collapse: collapse; width: 100%; font: 8.5pt/1.3 "Segoe UI", Arial, sans-serif; }
+th { background: #e8eef0; text-align: left; font-weight: 600; }
+th, td { border: 1px solid #ccc; padding: 2pt 4pt; vertical-align: top; }
+tr { break-inside: avoid; }
+table.main td:nth-child(2), table.main td:nth-child(5), table.main td:nth-child(6), table.main td:nth-child(7), table.full td:nth-child(2) { white-space: nowrap; }
+figure.tbl { break-inside: auto; }
+thead { display: table-header-group; }
+.wide { page: wide; }
+table.full { font-size: 6.4pt; line-height: 1.2; }
+table.full th, table.full td { padding: 1.5pt 2.5pt; }
+.stamps { break-before: page; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 6pt 10pt; }
+.stamp { display: grid; grid-template-columns: 1fr 1fr; gap: 2pt; break-inside: avoid; }
+.stamp img { width: 100%; display: block; }
+.stamp .cap { grid-column: 1 / 3; font-size: 8pt; margin-top: 1pt; }
+.titlepage { height: 250mm; display: flex; flex-direction: column; justify-content: center; break-after: page; }
+.titlepage .title { font-size: 22pt; font-weight: 600; line-height: 1.25; margin-bottom: 14pt; }
+.titlepage .sub { font: 13pt "Segoe UI", Arial, sans-serif; color: #355; margin-bottom: 30pt; }
+.titlepage .meta { font: 10pt "Segoe UI", Arial, sans-serif; color: #333; line-height: 1.7; }
+.box { border: 1px solid #9ab; background: #f4f8f9; padding: 6pt 9pt; margin: 6pt 0 10pt; }
+.placeholder { background: #fff3c4; padding: 2pt 4pt; font-family: "Segoe UI", Arial, sans-serif; }
+svg { width: 100%; height: auto; }
+
+h2 + figure.stamps, h2 + .stamps { break-before: auto; }
+.titlepage .logo { font: 12pt "Segoe UI", Arial, sans-serif; margin-bottom: 24pt; width: 40mm; text-align: center; padding: 8pt; }
+.titlepage .prov { font: 8pt "Segoe UI", Arial, sans-serif; color: #666; margin-top: 30pt; line-height: 1.5; }
+a { color: #1a5c7a; }
+.agrid-fig { margin: 0; }
+.agrid-fig figcaption { font-size: 8.5pt; margin: 0 0 4pt; }
+.agrid { display: flex; flex-wrap: wrap; gap: 3pt 4pt; }
+.atile { break-inside: avoid; border: 0.5pt solid #ddd; padding: 2pt; width: calc(20% - 4pt); box-sizing: border-box; }
+.apair { display: flex; gap: 1.5pt; }
+.apair img { width: calc(50% - 0.75pt); display: block; }
+.acap { font: 6.2pt/1.25 "Segoe UI", Arial, sans-serif; margin-top: 1.5pt; }
+
+figure.early { margin: 6pt 0; break-inside: avoid; }
+figure.early img { width: 84%; display: block; margin: 0 auto; }
+figure.early figcaption { font-size: 8.5pt; margin-top: 4pt; }
+.titlepage .logo img { max-height: 16mm; max-width: 45mm; }
+
+.titlepage { position: relative; }
+.titlepage .logo { position: absolute; top: 0; right: 0; width: auto; margin: 0; padding: 0; background: none; }
+.titlepage .logo img { height: 9mm; width: auto; max-width: none; }

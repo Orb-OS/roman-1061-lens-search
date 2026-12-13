@@ -1,0 +1,65 @@
+[
+{
+"Unique_Identifier": "EUCL-DR1-L013749",
+"RA_obj": "52.6912474855",
+"DEC_obj": "-52.3940849984",
+"Expert_Grade": "A",
+"Expert_Score": "2.999685249169453"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L011570",
+"RA_obj": "52.2167131841",
+"DEC_obj": "-52.5209283521",
+"Expert_Grade": "B",
+"Expert_Score": "1.9648967844117065"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L012487",
+"RA_obj": "52.48663028757196",
+"DEC_obj": "-52.36410253684444",
+"Expert_Grade": "C",
+"Expert_Score": "0.896865274521897"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L009995",
+"RA_obj": "52.5967586221",
+"DEC_obj": "-53.0497466487",
+"Expert_Grade": "B",
+"Expert_Score": "1.906102042409384"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L003345",
+"RA_obj": "52.3968393617",
+"DEC_obj": "-52.333296296",
+"Expert_Grade": "A",
+"Expert_Score": "2.823277060776008"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L016185",
+"RA_obj": "52.9713571623",
+"DEC_obj": "-52.1796537179",
+"Expert_Grade": "B",
+"Expert_Score": "1.7767193274725956"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L007887",
+"RA_obj": "52.479800202",
+"DEC_obj": "-52.3049622961",
+"Expert_Grade": "C",
+"Expert_Score": "1.1537148012582426"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L004229",
+"RA_obj": "52.3364988836",
+"DEC_obj": "-53.0227684986",
+"Expert_Grade": "B",
+"Expert_Score": "1.9184085077147264"
+},
+{
+"Unique_Identifier": "EUCL-DR1-L011565",
+"RA_obj": "52.9080098852",
+"DEC_obj": "-52.513359065",
+"Expert_Grade": "B",
+"Expert_Score": "1.981921569021352"
+}
+]

@@ -1,0 +1,26 @@
+{
+ "merged_view": {
+  "path": "v2/results/ranked_v22_r2_supplement_20261213_merged_view.json",
+  "sha256": "130c548160d9bf61a37238d81182d11a4915f02aebbcdfd209e5ace13a43786d",
+  "sha256_crlf_windows_checkout": "2c59208d51446a9a46c843802ebda18ad1d2f1ba77c1b429fff81ceec2f675c2"
+ },
+ "r2_records": {
+  "path": "v2/results/ranked_v22_r2_merged.jsonl",
+  "sha256": "70c9b6fb03078b6228543ff99b8498e5b8a58483d0be64edaa98827972a09ee7"
+ },
+ "supplement_records": {
+  "path": "v2/results/ranked_v22_r2_supplement_20261213.jsonl",
+  "sha256": "7f2dea3a74d345a6c42081dde2d1b371534b735428064aceee8365e0d0786293",
+  "sha256_crlf_windows_checkout": "c1ae47a9c4d5b28094daa4772ca4c95f2b65683d2c73b9ecfc33bc119451ebba"
+ },
+ "cnn_crosscheck": {
+  "path": "cnn_crosscheck/cnn_crosscheck.json",
+  "sha256": "c7228f44502d2322dad1eda9d2c29713d3b7abec3ab908a909df1d6216d5773d"
+ },
+ "v3_field_run": {
+  "path": "v3/results/field_v3_final.jsonl",
+  "sha256": "bb3a345c5aa02c223bad1404222963bf4ef6b06bf8add240f3608f5292afbfee",
+  "note": "field_v3_final.jsonl (sha256 6e3ff4558e467c99055bc60ce0d171db69596da38c266c753cda7d61aaf2bbdc, PREDECLARATION_v3.md R6) with \"key\" renamed \"cand_id\" by recid.to_disk; content otherwise equal"
+ },
+ "_note": "sha256 is of the file with LF line endings (the git blob). Where an earlier record quotes a Windows CRLF working-copy hash, it is given as sha256_crlf_windows_checkout."
+}
